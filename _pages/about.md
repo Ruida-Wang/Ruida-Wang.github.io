@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I’m a Research Associate (副教授) at Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS).
+I’m a Research Associate (Associate Professor) at Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS).
 
 My research focuses on Cryptography, with a particular emphasis on the theory, implementation and application of Fully Homomorphic Encryption **(FHE)**.
 
@@ -92,8 +92,9 @@ Our AES transciphering code from *Refined TFHE Leveled Homomorphic Evaluation an
 Co-organizer (with Xianhui Lu). ASIACRYPT 2026 affiliated workshop · December 7, 2026 · The Hong Kong Polytechnic University<br>
 [Workshop website](https://pqc-fhe-workshop.github.io/PQC-FHE-2026/) · [ASIACRYPT 2026 affiliated events](https://asiacrypt.iacr.org/2026/affiliated.php)
 
-**FHE School 2027**<br>
-Co-organizer. Tentatively May 17–21, 2027 · Details to be announced.
+**FHE School 2027: From Theory to Efficient Private AI Inference**<br>
+Co-organizer. May 17–21, 2027 (to be confirmed) · Republic of Korea<br>
+[Official website](https://desilo.ai/fhe-school-2027)
 
 ---
 
