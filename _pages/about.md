@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I’m a Research Associate at Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS).
+I’m a Research Associate (副教授) at Institute of Information Engineering, Chinese Academy of Sciences (IIE, CAS).
 
 My research focuses on Cryptography, with a particular emphasis on the theory, implementation and application of Fully Homomorphic Encryption **(FHE)**.
 
@@ -47,29 +47,32 @@ You can find my publications and citation statistics on my
 **Can Verifiable PIR Match the Online Efficiency of SimplePIR?**<br>
 Xinxuan Zhang, **Ruida Wang\***, Zirui Wang, Yuming Guo, Jikang Bai, Yuanju Wei, Yi Deng, Xianhui Lu<br>
 [**IEEE Symposium on Security and Privacy (S&P) • 2027**](https://sp2027.ieee-security.org/)<br>
-Accepted, to appear.
+Accepted, to appear. [Paper](https://arxiv.org/abs/2611.22911) · [PDF](https://arxiv.org/pdf/2611.22911)
 
 **Three-Round Weak Non-Malleable Zero-Knowledge Argument**<br>
 Xinxuan Zhang, Yuanju Wei, Zhichao Wang, Zhongliang Zhang, Ming Yang, **Ruida Wang**, Yi Deng\*, Hailong Wang<br>
 [**International Conference on the Theory and Application of Cryptology and Information Security (ASIACRYPT) • 2026**](https://asiacrypt.iacr.org/2026/)<br>
 Accepted, to appear. [Paper](https://eprint.iacr.org/2026/1964) · [PDF](https://eprint.iacr.org/2026/1964.pdf)
 
-**Circuit Bootstrapping: Faster and Smaller**<br>
-**Ruida Wang**, Yundi Wen, Zhihao Li, Xianhui Lu\*, Benqiang Wei, Kun Liu, Kunpeng Wang<br>
-[**Annual International Conference on the Theory and Applications of Cryptographic Techniques (EUROCRYPT) • 2024**](https://link.springer.com/chapter/10.1007/978-3-031-58723-8_12)<span class='show_paper_citations' data='hpoTTfgAAAAJ:WbkHhVStYXYC'></span>
+**Decoupled TFHE-type Functional Bootstrapping**<br>
+Zhihao Li, Xuan Shen, Xianhui Lu\*, **Ruida Wang**, Yuan Zhao, Zhiwei Wang<br>
+[**ACM SIGSAC Conference on Computer and Communications Security (CCS) • 2026**](https://www.sigsac.org/ccs/CCS2026/)<br>
+[Paper](https://dl.acm.org/doi/10.1145/3830454.3832615) · [PDF](https://dl.acm.org/doi/pdf/10.1145/3830454.3832615)
 
 **Refined TFHE Leveled Homomorphic Evaluation and Its Application**<br>
 **Ruida Wang**, Jincheol Ha (co-first author), Xuan Shen, Xianhui Lu\*, Chunling Chen, Kunpeng Wang, Jooyoung Lee\*<br>
-[**ACM SIGSAC Conference on Computer and Communications Security (CCS) • 2025**](https://dl.acm.org/doi/abs/10.1145/3719027.3744873)<span class='show_paper_citations' data='hpoTTfgAAAAJ:KxtntwgDAa4C'></span>
-
+[**ACM SIGSAC Conference on Computer and Communications Security (CCS) • 2025**](https://dl.acm.org/doi/abs/10.1145/3719027.3744873)<span class='show_paper_citations' data='hpoTTfgAAAAJ:KxtntwgDAa4C'></span><br>
+[Paper](https://eprint.iacr.org/2024/1318) · [PDF](https://eprint.iacr.org/2024/1318.pdf)
 
 **Phalanx: An FHE-Friendly SNARK for Verifiable Computation on Encrypted Data**<br>
 Xinxuan Zhang, **Ruida Wang\***, Zeyu Liu, Binwu Xiang, Yi Deng\*, Xianhui Lu\*<br>
-[**ACM SIGSAC Conference on Computer and Communications Security (CCS) • 2025**](https://dl.acm.org/doi/10.1145/3719027.3765226)<span class='show_paper_citations' data='hpoTTfgAAAAJ:WbkHhVStYXYC'></span>
+[**ACM SIGSAC Conference on Computer and Communications Security (CCS) • 2025**](https://dl.acm.org/doi/10.1145/3719027.3765226)<span class='show_paper_citations' data='hpoTTfgAAAAJ:WbkHhVStYXYC'></span><br>
+[Paper](https://eprint.iacr.org/2025/302) · [PDF](https://eprint.iacr.org/2025/302.pdf)
 
-**Decoupled TFHE-type Functional Bootstrapping**<br>
-Zhihao Li, Xuan Shen, Xianhui Lu\*, **Ruida Wang**, Yuan Zhao, Zhiwei Wang<br>
-[**ACM SIGSAC Conference on Computer and Communications Security (CCS) • 2026**](https://www.sigsac.org/ccs/CCS2026/)
+**Circuit Bootstrapping: Faster and Smaller**<br>
+**Ruida Wang**, Yundi Wen, Zhihao Li, Xianhui Lu\*, Benqiang Wei, Kun Liu, Kunpeng Wang<br>
+[**Annual International Conference on the Theory and Applications of Cryptographic Techniques (EUROCRYPT) • 2024**](https://link.springer.com/chapter/10.1007/978-3-031-58723-8_12)<span class='show_paper_citations' data='hpoTTfgAAAAJ:WbkHhVStYXYC'></span><br>
+[Paper](https://eprint.iacr.org/2024/323) · [PDF](https://eprint.iacr.org/2024/323.pdf)
 
 \* Corresponding author.
 
@@ -82,6 +85,15 @@ Our NTT-based (EUROCRYPT 2024) and FFT-based (CCS 2025) circuit bootstrapping im
 **AES Transciphering in the HE.org Benchmark Suite**<br>
 Our AES transciphering code from *Refined TFHE Leveled Homomorphic Evaluation and Its Application* (CCS 2025) is included as the reference implementation for the AES transciphering workload in the FHE benchmarking suite of [HomomorphicEncryption.org (HE.org)](https://www.homomorphicencryption.org/).<br>
 [Benchmark project](https://github.com/fhe-benchmarking/transciphering) · [Reference implementation and attribution](https://github.com/fhe-benchmarking/transciphering/blob/main/submission/README.md)
+
+# 🤝 Community Activities
+
+**PQC-FHE 2026: 1st Workshop on the Design and Analysis of Post-Quantum Cryptography and Fully Homomorphic Encryption**<br>
+Co-organizer (with Xianhui Lu). ASIACRYPT 2026 affiliated workshop · December 7, 2026 · The Hong Kong Polytechnic University<br>
+[Workshop website](https://pqc-fhe-workshop.github.io/PQC-FHE-2026/) · [ASIACRYPT 2026 affiliated events](https://asiacrypt.iacr.org/2026/affiliated.php)
+
+**FHE School 2027**<br>
+Co-organizer. Tentatively May 17–21, 2027 · Details to be announced.
 
 ---
 
